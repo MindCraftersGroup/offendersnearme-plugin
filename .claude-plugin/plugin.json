@@ -8,7 +8,7 @@
   "repository": "https://github.com/MindCraftersGroup/offendersnearme-plugin",
   "license": "MIT",
   "keywords": ["sex offender registry", "family safety", "neighborhood", "public records", "alerts"],
-  "icon": "./assets/logo.png",
+  "icon": "./.claude-plugin/icon.png",
   "documentationUrl": "https://offendersnear.me/ai",
   "supportUrl": "https://offendersnear.me/contact",
   "privacyPolicyUrl": "https://offendersnear.me/privacy",
