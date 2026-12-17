@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "offendersnearme": {
+      "type": "http",
+      "url": "https://api.offendersnear.me/mcp"
+    }
+  }
+}

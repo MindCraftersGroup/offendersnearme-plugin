@@ -1,0 +1,16 @@
+{
+  "name": "offendersnearme",
+  "displayName": "OffendersNearMe",
+  "version": "1.0.0",
+  "description": "Registered sex offenders near any US address, from official state registries: counts within ¼, ½ and 1 mile, the nearest record in full, every record for subscribers, saved places and move-in alerts.",
+  "author": { "name": "MindCrafters LLC", "url": "https://offendersnear.me" },
+  "homepage": "https://offendersnear.me/ai",
+  "repository": "https://github.com/MindCraftersGroup/offendersnearme-plugin",
+  "license": "MIT",
+  "keywords": ["sex offender registry", "family safety", "neighborhood", "public records", "alerts"],
+  "icon": "./assets/logo.png",
+  "documentationUrl": "https://offendersnear.me/ai",
+  "supportUrl": "https://offendersnear.me/contact",
+  "privacyPolicyUrl": "https://offendersnear.me/privacy",
+  "termsOfServiceUrl": "https://offendersnear.me/terms"
+}

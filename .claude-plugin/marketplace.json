@@ -1,0 +1,12 @@
+{
+  "name": "offendersnearme",
+  "owner": { "name": "MindCrafters LLC", "url": "https://offendersnear.me" },
+  "metadata": { "description": "OffendersNearMe for Claude: the sex offender registry near any US address." },
+  "plugins": [
+    {
+      "name": "offendersnearme",
+      "source": "./",
+      "description": "Registered sex offenders near any US address, from official state registries, with saved places and move-in alerts for subscribers."
+    }
+  ]
+}
