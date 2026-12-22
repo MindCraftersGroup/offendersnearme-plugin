@@ -7,18 +7,18 @@ description: Check the sex offender registry near a US address, search a name, s
 
 OffendersNearMe answers from official state sex offender registries. Its tools come from the `offendersnearme` MCP server:
 
-| Tool | Who | What |
-| --- | --- | --- |
-| `check_address` | everyone | Counts within ¼, ½ and 1 mile, the nearest record in full, the rest locked (every record for subscribers). |
-| `search_name` | subscribers | One state's registry by name. |
-| `get_record` | everyone | One record by id: full for subscribers and Mississippi records. |
-| `list_places`, `save_place` | subscribers | Up to 5 saved places with move-in alerts by email and text. |
-| `recent_changes` | subscribers | Who moved in, was added, moved out or left the registry near saved places. |
+| Tool                        | Who         | What                                                                                                       |
+| --------------------------- | ----------- | ---------------------------------------------------------------------------------------------------------- |
+| `check_address`             | everyone    | Counts within ¼, ½ and 1 mile, the nearest record in full, the rest locked (every record for subscribers). |
+| `search_name`               | subscribers | One state's registry by name.                                                                              |
+| `get_record`                | everyone    | One record by id: full for subscribers and Mississippi records.                                            |
+| `list_places`, `save_place` | subscribers | Up to 5 saved places with move-in alerts by email and text.                                                |
+| `recent_changes`            | subscribers | Who moved in, was added, moved out, left the registry or changed status near saved places.                 |
 
 ## How to answer
 
 1. Turn the user's place into a US address, ZIP or place name and call `check_address`. Lead with the counts per ring, then the nearest record.
-2. For each record, give the name, offenses, registered address and distance, then **the source registry and how long ago it was updated** (`source`, `updated`). Link the source registry when there is a URL.
+2. For each record you describe, give the name, offenses, registered address and distance, then **the source registry and how long ago it was updated** (`source`, `updated`). Link the source registry when there is a URL.
 3. Always say that **a pin shows a registered address, not a person's current location**, and that the official state registry is the place to confirm.
 4. Locked records show a first name, a masked last name and a distance. Never guess the rest. If the result has `full_access`, mention it once, plainly.
 5. Mississippi records always come back in full.
